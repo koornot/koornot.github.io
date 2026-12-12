@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>江戸時刻 サポート / Edo Time Support</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.8;
+    max-width: 44rem;
+    margin: 0 auto;
+    padding: 2rem 1.25rem 5rem;
+    color: #1a1a1a;
+    background: #fff;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e8e8e8; background: #161616; }
+    a { color: #7fb0ff; }
+    hr { border-color: #333; }
+
+  }
+  h1 { font-size: 1.5rem; line-height: 1.4; margin-top: 0; }
+  h2 { font-size: 1.1rem; margin-top: 2.5rem; border-bottom: 2px solid #1e3ea2; padding-bottom: .3rem; }
+  h3 { font-size: 1rem; margin-top: 1.8rem; margin-bottom: .3rem; }
+  hr { margin: 4rem 0; border: 0; border-top: 1px solid #ddd; }
+  .lead { font-size: 1.05rem; }
+  ol { padding-left: 1.4rem; }
+  .q { font-weight: 700; margin-top: 1.8rem; margin-bottom: .3rem; }
+  .a { margin-top: 0; }
+  .lang { font-size: .95rem; }
+</style>
+</head>
+<body>
+
+<p class="lang"><a href="#en">English</a></p>
+
+<h1>江戸時刻 サポート</h1>
+
+<p class="lead">日の出と日の入りで刻を区切る「不定時法」の時計です。今いる場所・今日の日付に合わせて、江戸の十二の刻を計算します。</p>
+
+<h2>ウィジェットを置く</h2>
+<ol>
+  <li>ホーム画面かロック画面の何もないところを長押しする</li>
+  <li>「編集」→「ウィジェットを追加」で「江戸時刻」を選ぶ</li>
+  <li>見え方は、アプリの「設定」→「ウィジェット」で、置く場所（小・中・大・ロック画面・スタンバイ）ごとに選ぶ</li>
+</ol>
+
+<h2>Apple Watchの文字盤に置く</h2>
+<ol>
+  <li>文字盤を長押しして「編集」をタップする</li>
+  <li>コンプリケーションの枠をタップし、「江戸時刻」を選ぶ（丸・角・長方形・一行に対応）</li>
+  <li>見え方は、Watchのアプリの設定（歯車）→「表示」で選ぶ</li>
+</ol>
+
+<h2>アシスティブアクセスで使う</h2>
+<ol>
+  <li>先に、江戸時刻の「設定」→「アシスティブアクセス」で、出すものを選んでおく</li>
+  <li>iPhoneの設定（歯車のアイコン）→「アクセシビリティ」→「アシスティブアクセス」で、江戸時刻を追加する</li>
+</ol>
+
+<h2>よくある質問</h2>
+
+<p class="q">位置情報を許可していないのに、刻が出ています</p>
+<p class="a">端末のタイムゾーンから場所を決めています（日本のタイムゾーンなら東京付近）。今いる場所ぴったりの刻を見たいときは、「場所」→「現在地」→「GPSで場所を更新」を押してください。位置情報を読むのは、押したときだけです。</p>
+
+<p class="q">引っ越した・旅先に来たのに、場所が前のままです</p>
+<p class="a">GPSで決めた場所は、押したときの場所のまま保たれます。新しい場所で「GPSで場所を更新」をもう一度押してください。端末のタイムゾーンが変わった場合は、タイムゾーンから決めた場所に自動で戻ります。</p>
+
+<p class="q">Apple WatchとiPhoneで場所が違います</p>
+<p class="a">WatchのアプリはiPhoneと通信せず、ひとりで動きます。場所もそれぞれに持っています。Watchでは、設定（歯車）→「現在地」→「GPSで場所を更新」で決めてください。</p>
+
+<p class="q">ほかの資料と、刻の始まりが少し違います</p>
+<p class="a">このアプリは、太陽が地平線に出入りする「日の出」「日の入り」で昼と夜を分けます。江戸時代の暦には、明け六つ・暮れ六つを日の出・日の入りより前後にずらし、空が白む頃・暗くなる頃に置いたものもあり、資料によって数十分ほど違うことがあります。</p>
+
+<p class="q">夏と冬で、一刻の長さがずいぶん違います</p>
+<p class="a">それが不定時法です。昼の6つの刻は昼の長さを、夜の6つの刻は夜の長さを6等分するので、夏は昼の刻が長く、冬は夜の刻が長くなります。「季節」で日付を動かすと比べられます。</p>
+
+<p class="q">北極や南極の近くでは、どうなりますか</p>
+<p class="a">白夜（日が沈まない日）は夜の長さがゼロなので、夜の6つの刻は長さゼロで一瞬で過ぎ、昼の6つの刻が一日を埋めます。極夜（日が昇らない日）はその逆です。十二の刻の順番は崩れません。「場所」→「場所をめぐる」→「緯度」で、北極点まで動かして確かめられます。</p>
+
+<p class="q">ウィジェットの刻が、変わり目ですぐに変わらないことがあります</p>
+<p class="a">ウィジェットとコンプリケーションは、次の刻の変わり目に書き換わるよう予約しています。書き換えの時刻はiPhone・Apple Watchの側が決めるため、少し遅れることがあります。アプリを開くと、その時点の刻が出ます。</p>
+
+<p class="q">通信はしますか</p>
+<p class="a">しません。計算はすべて端末の中で行います。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+
+<h2>刻の計算のしかた</h2>
+<p>アプリの中では、次の順で計算しています。</p>
+<ol>
+  <li>場所の緯度・経度と日付から、太陽の位置を計算します。式は、天文計算で広く使われる Jean Meeus『Astronomical Algorithms』の簡易版です。</li>
+  <li>太陽の中心が地平線の下0.833°に来る時刻を、日の出・日の入りとします。0.833°は、空気で太陽が浮いて見える分（約34′）と、太陽の半径（約16′）を足したものです。精度はおおむね1分です。</li>
+  <li>日の出から日の入りまでを6等分して、卯・辰・巳・午・未・申の刻とします。</li>
+  <li>日の入りから翌日の日の出までを6等分して、酉・戌・亥・子・丑・寅の刻とします。</li>
+</ol>
+<p>経度は日の出・日の入りが「いつ来るか」を、緯度は昼と夜が「どれだけ長いか」を決めます。白夜・極夜で日の出か日の入りが来ない日は、その側の6つの刻の長さをゼロとして、計算をそのまま続けます。</p>
+
+<h2>お問い合わせ</h2>
+<p><a href="mailto:koornot@gmail.com">koornot@gmail.com</a></p>
+
+<p><a href="privacy.html">プライバシーポリシー</a></p>
+
+<hr>
+
+<h1 id="en">Edo Time — Support</h1>
+
+<p class="lead">A clock based on temporal hours, the traditional Japanese system in which the hours are set by sunrise and sunset. It calculates the twelve hours of Edo for where you are and for today's date.</p>
+
+<h2>Adding a widget</h2>
+<ol>
+  <li>Touch and hold an empty area of the Home Screen or Lock Screen</li>
+  <li>Tap Edit → Add Widget, then choose Edo Time</li>
+  <li>Choose how each widget looks in the app under Settings → Widgets, separately for Small, Medium, Large, Lock Screen, and StandBy</li>
+</ol>
+
+<h2>Adding it to an Apple Watch face</h2>
+<ol>
+  <li>Touch and hold the watch face, then tap Edit</li>
+  <li>Tap a complication slot and choose Edo Time (circular, corner, rectangular, and inline are supported)</li>
+  <li>Choose how it looks in the Watch app's Settings (gear) → Display</li>
+</ol>
+
+<h2>Using it with Assistive Access</h2>
+<ol>
+  <li>First, choose what to show in Edo Time under Settings → Assistive Access</li>
+  <li>Then open the iPhone Settings app (the gear icon) → Accessibility → Assistive Access, and add Edo Time</li>
+</ol>
+
+<h2>Frequently asked questions</h2>
+
+<p class="q">The hours appear even though I haven't allowed location access</p>
+<p class="a">The place is estimated from your device's time zone (for example, near Tokyo for Japan's time zone). To see the hours for exactly where you are, tap Place → Here → Update Place with GPS. Your location is read only when you tap it.</p>
+
+<p class="q">I've moved or I'm traveling, but the place hasn't changed</p>
+<p class="a">A place set by GPS stays where it was when you tapped the button. Tap Update Place with GPS again at your new location. If your device's time zone changes, the app returns to the place estimated from the time zone on its own.</p>
+
+<p class="q">My Apple Watch and iPhone show different places</p>
+<p class="a">The Watch app runs on its own and does not communicate with the iPhone, so each keeps its own place. On the Watch, set it under Settings (gear) → Location → Update Place with GPS.</p>
+
+<p class="q">The hours begin a little differently from other sources</p>
+<p class="a">This app divides day and night at sunrise and sunset, when the sun crosses the horizon. Some Edo-period calendars placed the dawn and dusk bells (six at dawn, six at dusk) before sunrise and after sunset, when the sky begins to brighten and darken, so sources can differ by up to several tens of minutes.</p>
+
+<p class="q">An hour is much longer in summer than in winter</p>
+<p class="a">That is how temporal hours work. The six daytime hours divide the daylight into six, and the six nighttime hours divide the night into six, so daytime hours are longer in summer and nighttime hours are longer in winter. Change the date in Seasons to compare.</p>
+
+<p class="q">What happens near the North and South Poles?</p>
+<p class="a">On a day of midnight sun the night has no length, so the six nighttime hours pass in an instant and the six daytime hours fill the day. Polar night is the reverse. The order of the twelve hours never breaks. Try moving all the way to the North Pole under Place → Explore Places → Latitude.</p>
+
+<p class="q">A widget doesn't change right at the start of a new hour</p>
+<p class="a">Widgets and complications are scheduled to update at the start of the next hour, but iPhone and Apple Watch decide exactly when to redraw them, so the change can come a little late. Opening the app always shows the current hour.</p>
+
+<p class="q">Does the app connect to the internet?</p>
+<p class="a">No. Every calculation is done on your device. See the <a href="privacy.html">Privacy Policy</a> for details.</p>
+
+<h2>How the hours are calculated</h2>
+<p>Inside the app, the hours are calculated as follows.</p>
+<ol>
+  <li>The sun's position is calculated from the place's latitude and longitude and the date, using the simplified method from Jean Meeus's <cite>Astronomical Algorithms</cite>, widely used in astronomical calculation.</li>
+  <li>Sunrise and sunset are the moments when the center of the sun is 0.833° below the horizon. The 0.833° is the sum of how much the air lifts the sun's image (about 34′) and the sun's radius (about 16′). The result is accurate to about one minute.</li>
+  <li>The time from sunrise to sunset is divided into six: the Hours of the Rabbit, Dragon, Snake, Horse, Sheep, and Monkey.</li>
+  <li>The time from sunset to the next sunrise is divided into six: the Hours of the Rooster, Dog, Boar, Rat, Ox, and Tiger.</li>
+</ol>
+<p>Longitude decides when sunrise and sunset come; latitude decides how long day and night last. On days of midnight sun or polar night, when sunrise or sunset does not come, the six hours on that side are given no length and the calculation simply continues.</p>
+
+<h2>Contact</h2>
+<p><a href="mailto:koornot@gmail.com">koornot@gmail.com</a></p>
+
+<p><a href="privacy.html">Privacy Policy</a></p>
+
+</body>
+</html>
