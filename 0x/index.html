@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>0x.. · Apple Watch用16進電卓 / Hex Calculator</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header><a class="brand" href="./">0x..</a><nav><a href="./support/">サポート / Support</a><a href="./privacy/">Privacy</a><a href="#en" lang="en">English ↓</a></nav></header>
+<main class="home">
+<section id="ja"><div class="hero"><div>
+<div class="mono">0x..　/　APPLE WATCH</div>
+<h1>手首で作る、<br>32ビットのマスク。</h1>
+<p>0x.. は、16進・10進・2進を切り替えて計算できるApple Watch用電卓です。たとえばビット31、12、0をオンにすると <code>0x8000 1001</code>。各ビットをタップすると、その場で値が変わります。</p>
+<p class="muted">watchOS 10以降 · 21言語対応 · 符号なし32ビット</p>
+<a href="support/">使い方・お問い合わせ →</a>
+</div><div class="demo" hidden><small>ビットをタップして試す</small><output aria-live="polite">0x8000 1001</output><div class="grid"></div><button class="clear">すべて0にする</button></div></div>
+<h2>下位8ビットだけを反転するには</h2>
+<p>LOGICとHEXを選んで <code>A5 NOT</code> と押すと、32ビットすべてが反転して <code>0xFFFF FF5A</code> になります。続けて <code>AND FF =</code> と押すと、下位8ビットだけが残り、結果は <code>0x5A</code> です。</p></section>
+<section lang="en" id="en"><div class="hero"><div><div class="mono">0x..　/　APPLE WATCH</div>
+<h1>Build a bitmask on your wrist.</h1>
+<p>0x.. is a hex calculator for Apple Watch. Switch between hexadecimal, decimal and binary, or tap individual bits to edit a value. Bits 31, 12 and 0 together give you <code>0x8000 1001</code>.</p>
+<p class="muted">watchOS 10 or later · 21 languages · Unsigned 32-bit integers</p>
+<a href="support/#en">How to use 0x.. and get support →</a></div><div class="demo" hidden><small>Tap any bit to try it</small><output aria-live="polite">0x8000 1001</output><div class="grid"></div><button class="clear">Clear all bits</button></div></div>
+<h2>Invert just the low byte</h2><p>In LOGIC and HEX, press <code>A5 NOT</code>. Inverting all 32 bits gives <code>0xFFFF FF5A</code>. Press <code>AND FF =</code> to keep just the lowest eight bits. The result is <code>0x5A</code>.</p></section>
+</main>
+<footer><a href="#ja">日本語 ↑</a><a href="./">0x.. · Apple Watch</a><a href="./privacy/">プライバシーポリシー / Privacy Policy</a></footer>
+<script src="demo.js"></script>
+</body>
+</html>
